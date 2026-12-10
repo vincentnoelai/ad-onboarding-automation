@@ -1,0 +1,4 @@
+2026-12-09 19:14:53 - Starting Onboard run on 1 user(s) from .\new_hires.csv
+2026-12-09 19:14:53 - CREATED: Taylor Brooks (taylor.brooks) -> OU 'OU=Sales Department,DC=lab,DC=local', group 'Sales', temp pw set, must-change-at-logon.
+2026-12-09 19:14:55 - Welcome email drafted -> WelcomeEmail_taylor.brooks.txt
+2026-12-09 19:14:55 - Onboard run complete.

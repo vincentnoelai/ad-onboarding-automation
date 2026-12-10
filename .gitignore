@@ -1,0 +1,7 @@
+# Runtime output from the script (real runs, not the curated samples)
+ADUserAction_*.log
+WelcomeEmail_*.txt
+
+# Never commit secrets
+.env
+*.key
